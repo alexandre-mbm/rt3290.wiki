@@ -15,6 +15,17 @@ Talvez seja o caso de herdar da _jessie_, com testes, no Ubuntu 15.04, muito do 
 
 [firmware-ralink]: https://packages.debian.org/jessie/firmware-ralink
 
+# Kernel 3.12.0
+
+[Não vale a pena!][kernel-3.12] Mas a consideração de que as coisas funcionam nessa versão do Linux (núcleo) serve ao aprendizado. A pessoa que encontrou [como compilar para o 3.13 com patch][kernel-3.13] faz comentários a respeito de alguns commits no kernel.
+
+[kernel-3.12]: http://askubuntu.com/a/377973
+[kernel-3.13]: http://wirama.web.id/rt3290-bluetooth-rtbth-driver-with-kernel-3-13/
+
+# Kernel 3.13 + PATCH
+
+[**Finalmente!**][kernel-3.13]
+
 # Mediatek
 
 Simplesmente [não compila][Mediatek]. Mas não foi testada a versão que está no [Dropbox]. Convém compará-la com versões em [GitHub].
