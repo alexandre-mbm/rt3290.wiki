@@ -15,6 +15,14 @@ Talvez seja o caso de herdar da _jessie_, com testes, no Ubuntu 15.04, muito do 
 
 [firmware-ralink]: https://packages.debian.org/jessie/firmware-ralink
 
+# Mediatek
+
+Simplesmente [não compila][Mediatek]. Mas não foi testada a versão que está no [Dropbox]. Convém compará-la com versões em [GitHub].
+
+[Mediatek]: http://askubuntu.com/a/253660
+[Dropbox]: http://dl.dropbox.com/u/11876059/DPO_RT3290_LinuxSTA_V2600_20120508.tar.gz
+[GitHub]: ../GitHub
+
 # UniPKG
 
 [Fork][unipkg-github] do makepkg, o [unipkg] é um gerenciador de pacotes universal e modular. Suporta os formatos de pacote RPM, deb, TGZ do Slackware e TGZ do ArchLinux. O comando `unipkg -P deb` [seria usado][unipkg-deb] para gerar DEB a partir do arquivo `PKGBUILD`.
