@@ -1,4 +1,4 @@
-O principal objetivo deste repositório é reunir todos os códigos fonte existentes e organizá-los em branches e commits, para então estudá-los e compará-los, além confrontá-los com a versão que [resolve o problema][solução] da ausência de bluetooth em Ubuntu 15.04. Posteriormente, o trabalho poderá se voltar a fazer funcionar os LEDs do notebook HP Split X2, ou melhorar o driver do wifi.
+O principal objetivo deste repositório é reunir todos os códigos fonte existentes e organizá-los em branches e commits, para então estudá-los e compará-los, além confrontá-los com a versão que [resolve o problema][solução] da ausência de bluetooth em Ubuntu 15.04. Posteriormente o trabalho poderá se voltar a fazer funcionar os LEDs do notebook HP Split X2, ou melhorar o driver do wifi.
 
 Dentre vários [repositórios] no GitHub, os mais relevantes:
 
