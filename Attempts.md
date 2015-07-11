@@ -11,6 +11,10 @@ Não tem o [PPA][barracuda72] para Ubuntu 15.04 _vivid_. O [rtbth_core_bluez.c.p
 
 [Fork][unipkg-github] do makepkg, o [unipkg] é um gerenciador de pacotes universal e modular. Suporta os formatos de pacote RPM, deb, TGZ do Slackware e TGZ do ArchLinux. O comando `unipkg -P deb` [seria usado][unipkg-deb] para gerar DEB a partir do arquivo `PKGBUILD`.
 
+Para estudo futuro (pacote no AUR):
+- [rt3290sta-dkms] ‒ _Drivers for rt3290 chipset wireless cards_
+
 [unipkg]: http://freecode.com/projects/unipkg/
 [unipkg-github]: /matthewbauer/unipkg
 [unipkg-deb]: https://bbs.archlinux.org/viewtopic.php?pid=719213#p719213
+[rt3290sta-dkms]: https://aur.archlinux.org/packages/rt3290sta-dkms/
