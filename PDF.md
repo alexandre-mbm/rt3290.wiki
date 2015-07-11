@@ -13,10 +13,7 @@
 3. Rtbt Service Launching
   - Copy the `rtbt.bin` to `/etc/Wireless/RT3290` folder
   - Copy the `49rtbt` to `/usr/lib/pm-utils/sleep.d/` (suspend/hibernate support)
-  - **Run it!** `sudo ./rtbt.bin`
+  - **Run it!** `sudo ./rtbt.bin`  
+
     - The Bluetooth UI icon appears?  
       Then use the command `dmesg` to dump Linux kernel messages and make sure of the Bluetooth device have boot up successfully.
-
-4. Software Package Changed list (NB087_Ubuntu.zip)
-  - Update LED changing when Fn key involves.
-  - USLM is v2.0.3 and DDLM is v3.9.3
