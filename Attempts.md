@@ -24,7 +24,10 @@ Talvez seja o caso de herdar da _jessie_, com testes, no Ubuntu 15.04, muito do 
 
 # Kernel 3.13 + PATCH
 
-[**Finalmente!**][kernel-3.13]
+[**Finalmente!**][kernel-3.13] Especificamente [aqui][kernel-3.13_helvete], com o código fonte [`rtbth-3.9.3-patched.7z`][kernel-3.13_mediafire]. Compilou redondo no Ubuntu 15.04.
+
+[kernel-3.13_helvete]: http://wirama.web.id/rt3290-bluetooth-rtbth-driver-with-kernel-3-13/#comment-15
+[kernel-3.13_mediafire]: http://www.mediafire.com/download/2t59ayhx9fxxfoh/rtbth-3.9.3-patched.7z
 
 # Mediatek
 
