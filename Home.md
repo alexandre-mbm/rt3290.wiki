@@ -1,6 +1,6 @@
 **Missão desta wiki:**
 
-Reunir conhecimento para wifi e bluetooth RT3290 funcionarem adequadamente no Ubuntu 15.04. 
+Reunir conhecimento para RT3290 (wifi e bluetooth) funcionar em Ubuntu 15.04. 
 
 **Regras de edição:**
 
