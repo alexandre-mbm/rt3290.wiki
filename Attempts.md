@@ -34,9 +34,10 @@ Talvez seja o caso de herdar da _jessie_, com testes, no Ubuntu 15.04, muito do 
 
 # Mediatek
 
-Simplesmente [não compila][Mediatek]. Mas não foi testada a versão que está no [Dropbox]. Convém compará-la com versões em [GitHub].
+Simplesmente [não compila][Mediatek]. Mas não foi testada a versão que está no [Dropbox], somente a original que é nomeada [RT3290 PCIe][rt3290-pcie], a v2.5.0.0_Rev1 de 2012-09-11, sob GPLv2. Convém compará-la com versões em [GitHub].
 
 [Mediatek]: http://askubuntu.com/a/253660
+[rt3290-pcie]: http://www.mediatek.com/en/downloads1/downloads/rt3290-pcie/
 [Dropbox]: http://dl.dropbox.com/u/11876059/DPO_RT3290_LinuxSTA_V2600_20120508.tar.gz
 [GitHub]: ../GitHub
 
