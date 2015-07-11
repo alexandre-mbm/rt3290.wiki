@@ -67,7 +67,7 @@ Simplesmente [não compila][Mediatek]. Nem com as instruções EXTRA GUIDE daque
 
 # NB087
 
-O arquivo [`NB087_Ubuntu.zip`][NB087_Ubuntu.zip] foi referido para a consulta a seu PDF, no final das instruções de edição que seriam aplicáveis ao [Barracuda72](#barracuda72). O código fonte contido naquele ZIP [não compila][NB087_does-not-work], mas pode ainda servir para comparações e estudos.
+O arquivo [`NB087_Ubuntu.zip`][NB087_Ubuntu.zip] foi referido para a consulta a seu [PDF](PDF), no final das instruções de edição que seriam aplicáveis ao [Barracuda72](#barracuda72). O código fonte contido naquele ZIP [não compila][NB087_does-not-work], mas pode ainda servir para comparações e estudos.
 
 [NB087_Ubuntu.zip]: http://downloads.zotac.com/mediadrivers/mb/download/NB087_Ubuntu.zip
 [NB087_does-not-work]: http://askubuntu.com/a/339692
