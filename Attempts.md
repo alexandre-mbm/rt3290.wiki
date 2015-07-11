@@ -1,4 +1,6 @@
-Esta página faz referência a quase todas as dicas que foram ou seriam tentadas para o bluetooth da RT3290 funcionar no Ubuntu 15.04. Originalmente o dispositivo não é habilitado naquele sistema. 
+Esta página faz referência a quase todas as dicas que foram ou seriam tentadas para o bluetooth da RT3290 funcionar no Ubuntu 15.04. Originalmente o dispositivo não é habilitado naquele sistema.
+
+Solução: [Kernel 3.13 + PATCH](#kernel-313--patch)
 
 # Barracuda72
 
