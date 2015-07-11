@@ -7,6 +7,12 @@ Não tem o [PPA][barracuda72] para Ubuntu 15.04 _vivid_. O [rtbth_core_bluez.c.p
 [barracuda72-diffs]: https://launchpad.net/~barracuda72/+archive/ubuntu/ralink/+sourcepub/3340928/+listing-archive-extra
 [barracuda72-initial]: http://w3facility.org/question/ralink-rt-3290-bluetooth-problem-on-ubuntu-14-04/#answer-512857
 
+# Debian
+
+Talvez seja o caso de herdar da _jessie_, com testes, no Ubuntu 15.04, muito do pacote [firmware-ralink].
+
+[firmware-ralink]: https://packages.debian.org/jessie/firmware-ralink
+
 # UniPKG
 
 [Fork][unipkg-github] do makepkg, o [unipkg] é um gerenciador de pacotes universal e modular. Suporta os formatos de pacote RPM, deb, TGZ do Slackware e TGZ do ArchLinux. O comando `unipkg -P deb` [seria usado][unipkg-deb] para gerar DEB a partir do arquivo `PKGBUILD`.
