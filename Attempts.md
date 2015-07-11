@@ -2,6 +2,7 @@ Esta página faz referência a quase todas as dicas que foram ou seriam tentadas
 
 Solução: [Kernel 3.13 + PATCH](#kernel-313--patch)
 
+Versão do sistema operacional e do kernel:
 ```console
 $ lsb_release -a
 No LSB modules are available.
