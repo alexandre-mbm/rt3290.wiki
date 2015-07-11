@@ -1,3 +1,5 @@
+O principal objetivo deste repositório é reunir todos os códigos fonte existentes e organizá-los em branches e commits, para então estudá-los e compará-los, além confrontá-los com a versão que [resolve o problema][solução] da ausência de bluetooth em Ubuntu 15.04. Posteriormente, o trabalho poderá se voltar a fazer funcionar os LEDs do notebook HP Split X2, ou melhorar o driver do wifi.
+
 Dentre vários [repositórios] no GitHub, os mais relevantes:
 
 - [pkeeper/rt3290sta] ‒ `master` `dkms` ‒ Forked driver for Ralink RT3290 Wi-Fi adapter for Linux Kernel => 3.11
@@ -18,3 +20,5 @@ Dentre vários [repositórios] no GitHub, os mais relevantes:
 [KNPhoenix/RT3290sta-WiFi]: /KNPhoenix/RT3290sta-WiFi
 [Valantin/rtbth]: /Valantin/rtbth
 [arachnid92/rt3290sta-dkms-aur_fixed]: /arachnid92/rt3290sta-dkms-aur_fixed
+
+[solução]: ../Attempts#kernel-313--patch
