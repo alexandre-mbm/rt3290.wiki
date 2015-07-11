@@ -4,12 +4,13 @@ Solução: [Kernel 3.13 + PATCH](#kernel-313--patch)
 
 # Barracuda72
 
-Não tem o [PPA][barracuda72] para Ubuntu 15.04 _vivid_. O [rtbth_core_bluez.c.patch] de giutrec e forks correlatos não aplicam-se corretamente. Existem [diffs][barracuda72-diffs] que podem nos dizer algo. Uma [tentativa inicial][barracuda72-initial] de se fazer edições manuais não foi bem sucedida.
+Não tem o [PPA][barracuda72] para Ubuntu 15.04 _vivid_. O [rtbth_core_bluez.c.patch] de giutrec e forks correlatos não aplicam-se corretamente. Existem [diffs][barracuda72-diffs] que podem nos dizer algo. Uma [tentativa inicial][barracuda72-initial] [\[2\]][barracuda72-initial-at-askbuntu] de se fazer edições manuais não foi bem sucedida.
 
 [barracuda72]: https://launchpad.net/~barracuda72/+archive/ubuntu/ralink
 [rtbth_core_bluez.c.patch]: https://gist.github.com/giutrec/a93803da786384d1606e
 [barracuda72-diffs]: https://launchpad.net/~barracuda72/+archive/ubuntu/ralink/+sourcepub/3340928/+listing-archive-extra
 [barracuda72-initial]: http://w3facility.org/question/ralink-rt-3290-bluetooth-problem-on-ubuntu-14-04/#answer-512857
+[barracuda72-initial-at-askbuntu]:http://askubuntu.com/a/454873
 
 # Debian
 
@@ -38,6 +39,12 @@ Simplesmente [não compila][Mediatek]. Mas não foi testada a versão que está 
 [Mediatek]: http://askubuntu.com/a/253660
 [Dropbox]: http://dl.dropbox.com/u/11876059/DPO_RT3290_LinuxSTA_V2600_20120508.tar.gz
 [GitHub]: ../GitHub
+
+# NB087
+
+O arquivo [`NB087_Ubuntu.zip`][NB087_Ubuntu.zip] foi referido para a consulta a seu PDF, no final das instruções de edição que seriam aplicáveis ao [Barracuda72](#barracuda72). O código fonte contido naquele ZIP não compila, mas pode ainda servir para comparações e estudos.
+
+[NB087_Ubuntu.zip]: http://downloads.zotac.com/mediadrivers/mb/download/NB087_Ubuntu.zip
 
 # UniPKG
 
