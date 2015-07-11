@@ -1,3 +1,5 @@
+Esta página faz referência a quase todas as dicas que foram ou seriam tentadas para o bluetooth da RT3290 funcionar no Ubuntu 15.04. Originalmente o dispositivo não é habilitado naquele sistema. 
+
 # Barracuda72
 
 Não tem o [PPA][barracuda72] para Ubuntu 15.04 _vivid_. O [rtbth_core_bluez.c.patch] de giutrec e forks correlatos não aplicam-se corretamente. Existem [diffs][barracuda72-diffs] que podem nos dizer algo. Uma [tentativa inicial][barracuda72-initial] de se fazer edições manuais não foi bem sucedida.
