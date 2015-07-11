@@ -33,6 +33,17 @@ Talvez seja o caso de herdar da _jessie_, com testes, no Ubuntu 15.04, muito do 
 [kernel-3.13_helvete]: http://wirama.web.id/rt3290-bluetooth-rtbth-driver-with-kernel-3-13/#comment-15
 [kernel-3.13_mediafire]: http://www.mediafire.com/download/2t59ayhx9fxxfoh/rtbth-3.9.3-patched.7z
 
+Se `sudo ./tools/rtbt` estiver a executar, a listagem de interfaces será bem sucedida como segue:
+```console
+$ rfkill list all
+0: phy0: Wireless LAN
+	Soft blocked: no
+	Hard blocked: no
+3: hci0: Bluetooth
+	Soft blocked: no
+	Hard blocked: no
+```
+
 # Mediatek
 
 Simplesmente [não compila][Mediatek]. Nem com as instruções EXTRA GUIDE daquela resposta. Mas não foi testada a versão que está no [Dropbox], somente a original que é nomeada [RT3290 PCIe][rt3290-pcie], a v2.5.0.0_Rev1 de 2012-09-11, sob GPLv2. Convém compará-la com versões em [GitHub].
