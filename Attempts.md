@@ -1,0 +1,8 @@
+# Barracuda72
+
+Não tem o [PPA][barracuda72] para Ubuntu 15.04 _vivid_. O [rtbth_core_bluez.c.patch] de giutrec e forks correlatos não aplicam-se corretamente. Existem [diffs][barracuda72-diffs] que podem nos dizer algo.
+
+
+[barracuda72]: https://launchpad.net/~barracuda72/+archive/ubuntu/ralink
+[rtbth_core_bluez.c.patch]: https://gist.github.com/giutrec/a93803da786384d1606e
+[barracuda72-diffs]: https://launchpad.net/~barracuda72/+archive/ubuntu/ralink/+sourcepub/3340928/+listing-archive-extra
