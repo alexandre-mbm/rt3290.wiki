@@ -2,8 +2,15 @@
 
 Não tem o [PPA][barracuda72] para Ubuntu 15.04 _vivid_. O [rtbth_core_bluez.c.patch] de giutrec e forks correlatos não aplicam-se corretamente. Existem [diffs][barracuda72-diffs] que podem nos dizer algo. Uma [tentativa inicial][barracuda72-initial] de se fazer edições manuais não foi bem sucedida.
 
-
 [barracuda72]: https://launchpad.net/~barracuda72/+archive/ubuntu/ralink
 [rtbth_core_bluez.c.patch]: https://gist.github.com/giutrec/a93803da786384d1606e
 [barracuda72-diffs]: https://launchpad.net/~barracuda72/+archive/ubuntu/ralink/+sourcepub/3340928/+listing-archive-extra
 [barracuda72-initial]: http://w3facility.org/question/ralink-rt-3290-bluetooth-problem-on-ubuntu-14-04/#answer-512857
+
+# UniPKG
+
+[Fork][unipkg-github] do makepkg, o [unipkg] é um gerenciador de pacotes universal e modular. Suporta os formatos de pacote RPM, deb, TGZ do Slackware e TGZ do ArchLinux. O comando `unipkg -P deb` [seria usado][unipkg-deb] para gerar DEB a partir do arquivo `PKGBUILD`.
+
+[unipkg]: http://freecode.com/projects/unipkg/
+[unipkg-github]: /matthewbauer/unipkg
+[unipkg-deb]: https://bbs.archlinux.org/viewtopic.php?pid=719213#p719213
