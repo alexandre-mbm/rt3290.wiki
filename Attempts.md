@@ -2,6 +2,17 @@ Esta página faz referência a quase todas as dicas que foram ou seriam tentadas
 
 Solução: [Kernel 3.13 + PATCH](#kernel-313--patch)
 
+```console
+$ lsb_release -a
+No LSB modules are available.
+Distributor ID:	Ubuntu
+Description:	Ubuntu 15.04
+Release:	15.04
+Codename:	vivid
+$ uname -r
+3.19.0-22-generic
+```
+
 # Barracuda72
 
 Não tem o [PPA][barracuda72] para Ubuntu 15.04 _vivid_. O [rtbth_core_bluez.c.patch] de giutrec e forks correlatos não aplicam-se corretamente. Existem [diffs][barracuda72-diffs] que podem nos dizer algo. Uma [tentativa inicial][barracuda72-initial] [\[2\]][barracuda72-initial-at-askbuntu] de se fazer edições manuais não foi bem sucedida. Atenção para [`HAS_WPA_SUPPLICANT=y`][HAS_WPA_SUPPLICANT] não surtiu efeito.
