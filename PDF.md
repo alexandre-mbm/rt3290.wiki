@@ -1,10 +1,11 @@
-[`Ubuntu RT3290 Bluetooth Host Driver User Guide.pdf`](Attempts#nb087) synthesis
+The [`Ubuntu RT3290 Bluetooth Host Driver User Guide.pdf`](Attempts#nb087) synthesis
 
 1. User Environment
   - Change access permissions for binary files using `chmod`
 
 2. Module Installing
   - Use `lspci` to look up something like _"Bluetooth: Ralink corp. Device 3298"_.
+
   - Insert the module into kernel:  
        `sudo modprobe bluetooth` ‒ makes sure that BlueZ service is launched  
        `sudo insmod rtbth.ko`  
